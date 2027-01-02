@@ -15,3 +15,10 @@ The system consists of three main parts:
 - **Finance Department:** Verifies and approves payment transactions, issues receipts, and generates payment summary reports to support financial operations.
 
 The system integrates payment information between the Public Health and Finance Departments, improving coordination and waste collection fee management.
+
+## Project Objectives
+
+- To develop a centralized system for managing community waste collection services and related fees.
+- To integrate payment information between the Public Health and Finance Departments for better payment tracking and management.
+- To provide residents with convenient access to waste collection services and fee information through LINE.
+- To improve payment tracking and support more efficient financial operations and reporting.
