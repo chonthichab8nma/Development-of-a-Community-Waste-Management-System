@@ -42,3 +42,9 @@ The system integrates payment information between the Public Health and Finance 
 - Accept cash payments and verify payment slips.
 - Record payments and issue receipts.
 - Review payment history and generate daily payment summary reports.
+
+## Technology Stack
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=react,ts,tailwind)
