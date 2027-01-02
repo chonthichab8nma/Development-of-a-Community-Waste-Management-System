@@ -22,3 +22,23 @@ The system integrates payment information between the Public Health and Finance 
 - To integrate payment information between the Public Health and Finance Departments for better payment tracking and management.
 - To provide residents with convenient access to waste collection services and fee information through LINE.
 - To improve payment tracking and support more efficient financial operations and reporting.
+
+## Key Features
+
+### 1. Citizen Application (LINE LIFF)
+- LINE authentication and service location linking.
+- Submit waste collection and cancellation requests with supporting documents.
+- Track request statuses and view service information, fees, and outstanding balances.
+- Submit payment slips and view payment history and receipts.
+
+### 2. Public Health and Environment Department
+- Manage, review, and approve waste collection service requests.
+- Assess waste collection fees and manage service locations.
+- Confirm service activation and open fee collection periods.
+- Monitor service statuses and update residents' contact information.
+
+### 3. Fee Collection Staff
+- Review fee collection records and outstanding balances.
+- Accept cash payments and verify payment slips.
+- Record payments and issue receipts.
+- Review payment history and generate daily payment summary reports.
