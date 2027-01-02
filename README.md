@@ -48,3 +48,15 @@ The system integrates payment information between the Public Health and Finance 
 **Frontend**
 
 ![Frontend](https://skillicons.dev/icons?i=react,ts,tailwind)
+
+**Backend**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=postgres,prisma)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman) <img src="https://cdn.simpleicons.org/line/00C300" alt="LINE" width="48" height="48" />
